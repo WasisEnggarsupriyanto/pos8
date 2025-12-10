@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "905407306822",
+    "firebase_url": "https://pos8-95380-default-rtdb.asia-southeast1.firebasedatabase.app",
+    "project_id": "pos8-95380",
+    "storage_bucket": "pos8-95380.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:905407306822:android:3de6556ff29f9aac38fe47",
+        "android_client_info": {
+          "package_name": "com.wasis002.myapplication"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBnftULIlW4ce5D01Ns3kjnRrVu6OpK-T0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
